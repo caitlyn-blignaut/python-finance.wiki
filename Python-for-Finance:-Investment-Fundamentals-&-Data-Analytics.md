@@ -1,5 +1,3 @@
-# Python for Finance: Investment Fundamentals & Data Analytics
-
 ### 1. Course Outline <a name="Course-Outline"></a>
 
 #### PART 1 - Python
